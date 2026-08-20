@@ -5,7 +5,7 @@
   var CONFIG = {
     whatsapp: '5511997010649',            // ex.: '5511999999999' (só dígitos, com DDI)
     mensagem: 'Olá. Quero saber se minha empresa tem aderência ao mercado angolano e solicitar o diagnóstico.',
-    endpoint: '',
+    endpoint: 'https://formsubmit.co/ajax/lucas.zanetti@angobrasil.com',
     obrigado: 'obrigado.html'
   };
 
@@ -160,10 +160,21 @@
       setTimeout(ok, 450);
       return;
     }
+
+    dados._subject = 'Novo pedido de diagnóstico — ' + (dados.empresa || 'site');
+    dados._template = 'table';
+    dados._captcha = 'false';
+
     fetch(CONFIG.endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify(dados)
-    }).then(function (r) { r.ok ? ok() : falha(); }).catch(falha);
+    })
+      .then(function (r) { return r.json().catch(function () { return {}; }); })
+      .then(function (j) {
+        // só considera enviado quando o serviço confirma de fato
+        if (j && String(j.success) === 'true') { ok(); } else { falha(); }
+      })
+      .catch(falha);
   });
 })();
