@@ -466,3 +466,15 @@ p{margin:0 0 1em}p:last-child{margin-bottom:0}
   .rodape__b a{display:inline-flex;align-items:center;min-height:44px}
   .faq summary{padding-block:1.45rem}
 }
+
+/* ---------- equipe (bloco quem somos) ----------------------------------- */
+.equipe{display:grid;gap:1.6rem;margin-top:2.4rem;padding-top:2rem;
+  border-top:1px solid rgba(242,237,228,.18)}
+@media (min-width:560px){.equipe{grid-template-columns:1fr 1fr;gap:2.4rem}}
+.pessoa b{display:block;font-family:var(--serif);font-size:1.35rem;font-weight:600;
+  color:var(--bone);line-height:1.15}
+.pessoa span{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold-lt);margin-top:.4rem}
+.pessoa a{display:inline-flex;align-items:center;min-height:44px;font-size:.92rem;
+  opacity:.75;text-decoration:none;transition:opacity .2s}
+.pessoa a:hover{opacity:1;color:var(--gold-lt)}
