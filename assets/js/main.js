@@ -3,7 +3,7 @@
 
   /* ---- CONFIGURAÇÃO — preencher com os dados reais --------------------- */
   var CONFIG = {
-    whatsapp: '',            // ex.: '5511999999999' (só dígitos, com DDI)
+    whatsapp: '5511997010649',            // ex.: '5511999999999' (só dígitos, com DDI)
     mensagem: 'Olá. Quero saber se minha empresa tem aderência ao mercado angolano e solicitar o diagnóstico.',
     endpoint: '',
     obrigado: 'obrigado.html'
