@@ -5,7 +5,7 @@
   var CONFIG = {
     whatsapp: '5511997010649',            // ex.: '5511999999999' (só dígitos, com DDI)
     mensagem: 'Olá. Quero saber se minha empresa tem aderência ao mercado angolano e solicitar o diagnóstico.',
-    endpoint: 'https://formsubmit.co/ajax/lucas.zanetti@angobrasil.com',
+    endpoint: '',
     obrigado: 'obrigado.html'
   };
 
